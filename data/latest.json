@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:41:51+00:00",
+ "updated": "2026-12-09T02:42:30+00:00",
  "accounts": {
   "youtube": {
    "source": "rss",
@@ -85,7 +85,7 @@
    "views": 8864,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 1039.3
+   "viewsPerDay": 1039.2
   },
   {
    "platform": "youtube",
@@ -248,7 +248,7 @@
   "keywords": [],
   "notes": [
    "Add a YT_API_KEY secret to see trending FTC YouTube videos.",
-   "r/FTC feed unavailable this run (URLError)."
+   "r/FTC feed unavailable this run (HTTPError)."
   ]
  },
  "errors": []
