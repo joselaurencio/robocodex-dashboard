@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoboCodex Stats</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div>
+      <h1>RoboCodex Stats</h1>
+      <p class="muted" id="updated">Loading…</p>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" class="on" data-tab="overview">Overview</button>
+    <button role="tab" data-tab="videos">Videos</button>
+    <button role="tab" data-tab="trends">Trending</button>
+    <button role="tab" data-tab="ideas">Ideas <span class="badge" id="idea-count"></span></button>
+  </nav>
+  <button class="btn" id="log-btn">+ Log TikTok / IG numbers</button>
+</header>
+
+<main>
+  <div id="errors"></div>
+
+  <!-- OVERVIEW -->
+  <section data-panel="overview">
+    <div class="cards" id="platform-cards"></div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <h2>Followers over time</h2>
+        <div class="seg" id="range">
+          <button data-days="30">30d</button><button data-days="90" class="on">90d</button><button data-days="0">All</button>
+        </div>
+      </div>
+      <div id="growth-chart" class="chart"></div>
+      <details class="table-view"><summary>Show as table</summary><div id="growth-table"></div></details>
+    </div>
+
+    <div class="grid2">
+      <div class="panel">
+        <div class="panel-head"><h2>Best videos, last 30 days</h2><span class="muted small">by views per day</span></div>
+        <ol class="toplist" id="top-recent"></ol>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>Shorts vs long-form</h2><span class="muted small">YouTube, median views</span></div>
+        <div id="format-split"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section data-panel="videos" hidden>
+    <div class="filters">
+      <input type="search" id="q" placeholder="Search titles…">
+      <select id="f-platform"><option value="">All platforms</option><option value="youtube">YouTube</option><option value="instagram">Instagram</option><option value="tiktok">TikTok</option></select>
+      <select id="f-format"><option value="">All formats</option><option value="short">Shorts / Reels</option><option value="long">Long-form</option></select>
+      <select id="f-period"><option value="0">Any time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select>
+      <span class="muted small" id="v-count"></span>
+    </div>
+    <div class="panel flush">
+      <table class="vtable">
+        <thead><tr>
+          <th data-sort="title">Video</th>
+          <th data-sort="published" class="num">Posted</th>
+          <th data-sort="views" class="num">Views</th>
+          <th data-sort="viewsPerDay" class="num">Views/day</th>
+          <th data-sort="likes" class="num">Likes</th>
+          <th data-sort="comments" class="num">Comments</th>
+          <th data-sort="eng" class="num" title="(likes + comments) / views">Engage</th>
+          <th class="num">Trend</th>
+        </tr></thead>
+        <tbody id="vbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TRENDS -->
+  <section data-panel="trends" hidden>
+    <p class="muted intro">What FTC people are watching and talking about this week. Hit <b>☆ Save</b> on anything worth a video, it lands in Ideas.</p>
+    <div class="panel">
+      <div class="panel-head"><h2>Hot topics</h2><span class="muted small">words that keep showing up in this week's titles</span></div>
+      <div class="chips" id="keywords"></div>
+    </div>
+    <div class="grid2 wide-left">
+      <div class="panel">
+        <div class="panel-head"><h2>Trending FTC videos (7 days)</h2><span class="muted small">other channels, by views per day</span></div>
+        <div id="trend-yt"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>r/FTC this week</h2></div>
+        <ul class="plain" id="trend-reddit"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- IDEAS -->
+  <section data-panel="ideas" hidden>
+    <div class="panel">
+      <div class="panel-head"><h2>Video ideas</h2><span class="muted small">saved in this browser</span></div>
+      <form id="idea-form" class="idea-form">
+        <input id="idea-text" placeholder="New idea, e.g. “Make your FTC robot drive straight (with numbers)”" required>
+        <select id="idea-pillar">
+          <option>Make your robot do X</option><option>Mechanism breakdown</option><option>Season data</option><option>Build log / Will it work?</option><option>Other</option>
+        </select>
+        <button class="btn">Add</button>
+      </form>
+      <ul class="ideas" id="ideas"></ul>
+      <p class="muted small">Ideas live in this browser's storage. <button class="link" id="export-ideas">Copy all as text</button></p>
+    </div>
+  </section>
+</main>
+
+<div id="tip" class="tip" hidden></div>
+
+<dialog id="log">
+  <form method="dialog" id="log-form">
+    <h2>Log TikTok / Instagram numbers</h2>
+    <p class="muted small">These two apps don't share stats publicly, so copy them from the app's profile or analytics page. This writes the line for you; paste it into <code>data/manual.json</code> on GitHub and the dashboard updates in a minute.</p>
+    <div class="seg" id="log-kind"><button type="button" class="on" data-kind="account">Account totals</button><button type="button" data-kind="video">One video</button></div>
+    <div class="formgrid">
+      <label>Platform<select name="platform"><option value="tiktok">TikTok</option><option value="instagram">Instagram</option></select></label>
+      <label>Date<input type="date" name="date" required></label>
+      <label class="acct">Followers<input type="number" name="followers" min="0"></label>
+      <label class="acct">Total likes<input type="number" name="likes" min="0"></label>
+      <label class="acct">Posts<input type="number" name="posts" min="0"></label>
+      <label class="acct">Views (last 30 days)<input type="number" name="views" min="0"></label>
+      <label class="vid full" hidden>Title<input name="title"></label>
+      <label class="vid full" hidden>Link<input name="url" type="url"></label>
+      <label class="vid" hidden>Posted on<input type="date" name="published"></label>
+      <label class="vid" hidden>Views<input type="number" name="vviews" min="0"></label>
+      <label class="vid" hidden>Likes<input type="number" name="vlikes" min="0"></label>
+      <label class="vid" hidden>Comments<input type="number" name="vcomments" min="0"></label>
+      <label class="vid" hidden>Shares<input type="number" name="vshares" min="0"></label>
+      <label class="vid" hidden>Saves<input type="number" name="vsaves" min="0"></label>
+    </div>
+    <pre id="log-out" class="snippet"></pre>
+    <p class="muted small" id="log-where"></p>
+    <div class="row">
+      <button type="button" class="btn" id="log-copy">Copy line</button>
+      <a class="btn ghost" id="log-edit" target="_blank" rel="noopener">Open manual.json on GitHub ↗</a>
+      <button class="btn ghost" value="cancel">Close</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+ "_help": "Log TikTok/Instagram numbers here (the dashboard's 'Log numbers' button writes these lines for you). Dates are YYYY-MM-DD. Leave a number out if you don't have it.",
+ "tiktok": {
+  "snapshots": []
+ },
+ "instagram": {
+  "snapshots": []
+ },
+ "videos": []
+}
