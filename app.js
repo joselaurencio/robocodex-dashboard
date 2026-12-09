@@ -33,7 +33,7 @@ async function init() {
   const u = new Date(D.latest.updated);
   $("#updated").textContent = `Updated ${u.toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}`;
   if (D.latest.errors?.length) $("#errors").innerHTML = `<div class="errors">Last update had problems: ${D.latest.errors.map(esc).join(" · ")}</div>`;
-  renderCards(); renderGrowth(90); renderTopRecent(); renderFormatSplit();
+  renderCards(); renderGrowth(currentRange()); renderTopRecent(); renderFormatSplit();
   renderVideos(); renderTrends(); renderIdeas();
 }
 
@@ -61,7 +61,7 @@ function renderCards() {
     const s = followerSeries(p), dl = deltaOver(s, 30) || deltaOver(s, 7);
     const pv = vids.filter((v) => v.platform === p);
     const v30 = pv.filter((v) => v.published && Date.now() - parseDate(v.published) < 30 * DAY);
-    const srcLabel = { api: "live API", rss: "public feed", manual: a.asOf ? `logged ${ago(a.asOf)}` : "logged", none: "no data" }[a.source] || "";
+    const srcLabel = { live: "● live", api: "daily API", rss: "public feed", manual: a.asOf ? `logged ${ago(a.asOf)}` : "logged", none: "no data" }[a.source] || "";
     const followers = a.followers;
     let body;
     if (followers == null && p === "youtube") {
@@ -139,6 +139,7 @@ function renderGrowth(days) {
   $("#growth-table").innerHTML = `<table><tr><th>Date</th>${series.map((s) => `<th>${PLATFORMS[s.p].name}</th>`).join("")}</tr>
     ${dates.map((dt) => `<tr><td>${dt}</td>${series.map((s) => `<td>${fmt(s.pts.find((d) => d.date === dt)?.v)}</td>`).join("")}</tr>`).join("")}</table>`;
 }
+const currentRange = () => +($("#range button.on")?.dataset.days ?? 90);
 function niceTicks(lo, hi, n) {
   const span = hi - lo, step0 = span / n, mag = 10 ** Math.floor(Math.log10(step0));
   const step = [1, 2, 2.5, 5, 10].map((k) => k * mag).find((s) => s >= step0);
@@ -334,4 +335,4 @@ function updateLog() {
 }
 $("#log-copy").addEventListener("click", () => { navigator.clipboard.writeText($("#log-out").textContent); $("#log-copy").textContent = "Copied!"; setTimeout(() => ($("#log-copy").textContent = "Copy line"), 1500); });
 
-init();
+const ready = init();

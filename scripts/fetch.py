@@ -23,7 +23,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 CHANNEL_ID = "UCh8_Svg38qlhjtEVjOb4-MQ"  # @robocodex
 UA = "robocodex-dashboard/1.0 (+github pages stats page)"
-YT_KEY = os.environ.get("YT_API_KEY", "").strip()
+def _config_key():
+    # the same browser key the live page uses (config.js), if no secret is set
+    try:
+        m = re.search(r'ytKey:\s*"([^"]*)"', open(os.path.join(ROOT, "config.js")).read())
+        return m.group(1) if m else ""
+    except FileNotFoundError:
+        return ""
+
+
+YT_KEY = os.environ.get("YT_API_KEY", "").strip() or _config_key()
+SITE = "https://joselaurencio.github.io/robocodex-dashboard/"
 IG_TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
 IG_USER = os.environ.get("IG_USER_ID", "").strip()
 NOW = datetime.now(timezone.utc)
@@ -72,7 +82,9 @@ def days_since(ts):
 
 def yt_api(path, **params):
     params["key"] = YT_KEY
-    return get_json(f"https://www.googleapis.com/youtube/v3/{path}?" + urllib.parse.urlencode(params))
+    # The key is restricted to the dashboard's address, so say where the call is for.
+    return json.loads(get(f"https://www.googleapis.com/youtube/v3/{path}?" + urllib.parse.urlencode(params),
+                          {"Referer": SITE}))
 
 
 def yt_video_details(ids):

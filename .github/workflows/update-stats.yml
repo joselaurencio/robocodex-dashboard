@@ -2,7 +2,7 @@ name: update stats
 
 on:
   schedule:
-    - cron: "0 12 * * *"   # every day, 7 AM Central
+    - cron: "0 5 * * *"    # every night (11 PM Central): saves the day's numbers for the growth chart
   workflow_dispatch:        # "Run workflow" button on the Actions tab
   push:
     paths: ["data/manual.json"]  # refresh right after you log TikTok/IG numbers
@@ -35,4 +35,4 @@ jobs:
           git add data/
           git diff --cached --quiet && exit 0
           git commit -m "stats update $(date -u +%F)"
-          git push
+          git pull --rebase -q && git push
