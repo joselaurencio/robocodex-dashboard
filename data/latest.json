@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:11:17+00:00",
+ "updated": "2026-12-30T12:26:44+00:00",
  "accounts": {
   "youtube": {
    "source": "rss",
@@ -40,10 +40,10 @@
    "published": "2026-12-25T15:00:15+00:00",
    "seconds": null,
    "format": "short",
-   "views": 311,
+   "views": 319,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 72.3
+   "viewsPerDay": 65.2
   },
   {
    "platform": "youtube",
@@ -54,10 +54,10 @@
    "published": "2026-12-25T12:00:14+00:00",
    "seconds": null,
    "format": "short",
-   "views": 3082,
+   "views": 3113,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 696.6
+   "viewsPerDay": 620.3
   },
   {
    "platform": "youtube",
@@ -68,10 +68,10 @@
    "published": "2026-12-25T00:00:37+00:00",
    "seconds": null,
    "format": "long",
-   "views": 11452,
+   "views": 12153,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 2325.7
+   "viewsPerDay": 2202.4
   },
   {
    "platform": "youtube",
@@ -82,10 +82,10 @@
    "published": "2026-12-23T16:00:38+00:00",
    "seconds": null,
    "format": "short",
-   "views": 407,
+   "views": 422,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 65.0
+   "viewsPerDay": 61.6
   },
   {
    "platform": "youtube",
@@ -96,10 +96,10 @@
    "published": "2026-12-21T23:00:13+00:00",
    "seconds": null,
    "format": "short",
-   "views": 315,
+   "views": 323,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 39.5
+   "viewsPerDay": 37.7
   },
   {
    "platform": "youtube",
@@ -110,10 +110,10 @@
    "published": "2026-12-21T20:00:24+00:00",
    "seconds": null,
    "format": "long",
-   "views": 4410,
+   "views": 4501,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 545.1
+   "viewsPerDay": 518.3
   },
   {
    "platform": "youtube",
@@ -127,7 +127,7 @@
    "views": 317,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 30.9
+   "viewsPerDay": 29.2
   },
   {
    "platform": "youtube",
@@ -141,7 +141,7 @@
    "views": 196,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 17.3
+   "viewsPerDay": 16.5
   },
   {
    "platform": "youtube",
@@ -152,10 +152,10 @@
    "published": "2026-12-17T20:00:11+00:00",
    "seconds": null,
    "format": "long",
-   "views": 5720,
+   "views": 5814,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 473.1
+   "viewsPerDay": 458.3
   },
   {
    "platform": "youtube",
@@ -166,10 +166,10 @@
    "published": "2026-12-13T17:00:28+00:00",
    "seconds": null,
    "format": "short",
-   "views": 1142,
+   "views": 1169,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 70.4
+   "viewsPerDay": 69.5
   },
   {
    "platform": "youtube",
@@ -183,7 +183,7 @@
    "views": 258,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 15.2
+   "viewsPerDay": 14.7
   },
   {
    "platform": "youtube",
@@ -194,10 +194,10 @@
    "published": "2026-12-11T23:00:33+00:00",
    "seconds": null,
    "format": "short",
-   "views": 530,
+   "views": 531,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 29.5
+   "viewsPerDay": 28.6
   },
   {
    "platform": "youtube",
@@ -208,10 +208,10 @@
    "published": "2026-12-11T15:00:15+00:00",
    "seconds": null,
    "format": "long",
-   "views": 2411,
+   "views": 2420,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 131.8
+   "viewsPerDay": 128.1
   },
   {
    "platform": "youtube",
@@ -222,10 +222,10 @@
    "published": "2026-12-09T20:00:10+00:00",
    "seconds": null,
    "format": "long",
-   "views": 1758,
+   "views": 1831,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 87.5
+   "viewsPerDay": 88.5
   },
   {
    "platform": "youtube",
@@ -236,10 +236,10 @@
    "published": "2026-12-09T16:00:30+00:00",
    "seconds": null,
    "format": "short",
-   "views": 394,
+   "views": 395,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 19.4
+   "viewsPerDay": 18.9
   }
  ],
  "trends": {
