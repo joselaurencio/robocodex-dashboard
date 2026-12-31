@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:26:44+00:00",
+ "updated": "2026-12-31T12:48:31+00:00",
  "accounts": {
   "youtube": {
    "source": "rss",
@@ -33,6 +33,48 @@
  "videos": [
   {
    "platform": "youtube",
+   "id": "X1-UYOK4_VM",
+   "title": "Do you need to buy the new FTC System Core? #ftc #limelight #robots #robocodex #firsttechchallenge",
+   "url": "https://www.youtube.com/shorts/X1-UYOK4_VM",
+   "thumb": "https://i.ytimg.com/vi/X1-UYOK4_VM/mqdefault.jpg",
+   "published": "2026-12-30T20:31:53+00:00",
+   "seconds": null,
+   "format": "short",
+   "views": 1191,
+   "likes": null,
+   "comments": null,
+   "viewsPerDay": 1756.1
+  },
+  {
+   "platform": "youtube",
+   "id": "zwfvCOs4sDo",
+   "title": "Robot-Centric vs Field-Centric: Which is better? #FTC #robotics #robocodex",
+   "url": "https://www.youtube.com/shorts/zwfvCOs4sDo",
+   "thumb": "https://i.ytimg.com/vi/zwfvCOs4sDo/mqdefault.jpg",
+   "published": "2026-12-30T20:00:14+00:00",
+   "seconds": null,
+   "format": "short",
+   "views": 4338,
+   "likes": null,
+   "comments": null,
+   "viewsPerDay": 6195.3
+  },
+  {
+   "platform": "youtube",
+   "id": "B5KBV4VyXY0",
+   "title": "The A301's 30 Watts Has a Catch #FTC",
+   "url": "https://www.youtube.com/shorts/B5KBV4VyXY0",
+   "thumb": "https://i.ytimg.com/vi/B5KBV4VyXY0/mqdefault.jpg",
+   "published": "2026-12-30T16:00:01+00:00",
+   "seconds": null,
+   "format": "short",
+   "views": 336,
+   "likes": null,
+   "comments": null,
+   "viewsPerDay": 387.5
+  },
+  {
+   "platform": "youtube",
    "id": "n7LkjoR2ZPo",
    "title": "How Much Will FTC's A301 Motor Cost? #FTC",
    "url": "https://www.youtube.com/shorts/n7LkjoR2ZPo",
@@ -40,10 +82,10 @@
    "published": "2026-12-25T15:00:15+00:00",
    "seconds": null,
    "format": "short",
-   "views": 319,
+   "views": 332,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 65.2
+   "viewsPerDay": 56.2
   },
   {
    "platform": "youtube",
@@ -54,10 +96,10 @@
    "published": "2026-12-25T12:00:14+00:00",
    "seconds": null,
    "format": "short",
-   "views": 3113,
+   "views": 3211,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 620.3
+   "viewsPerDay": 532.2
   },
   {
    "platform": "youtube",
@@ -68,10 +110,10 @@
    "published": "2026-12-25T00:00:37+00:00",
    "seconds": null,
    "format": "long",
-   "views": 12153,
+   "views": 13040,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 2202.4
+   "viewsPerDay": 1995.9
   },
   {
    "platform": "youtube",
@@ -82,10 +124,10 @@
    "published": "2026-12-23T16:00:38+00:00",
    "seconds": null,
    "format": "short",
-   "views": 422,
+   "views": 449,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 61.6
+   "viewsPerDay": 57.1
   },
   {
    "platform": "youtube",
@@ -96,10 +138,10 @@
    "published": "2026-12-21T23:00:13+00:00",
    "seconds": null,
    "format": "short",
-   "views": 323,
+   "views": 334,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 37.7
+   "viewsPerDay": 34.9
   },
   {
    "platform": "youtube",
@@ -110,10 +152,10 @@
    "published": "2026-12-21T20:00:24+00:00",
    "seconds": null,
    "format": "long",
-   "views": 4501,
+   "views": 4683,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 518.3
+   "viewsPerDay": 482.8
   },
   {
    "platform": "youtube",
@@ -124,10 +166,10 @@
    "published": "2026-12-19T16:00:02+00:00",
    "seconds": null,
    "format": "short",
-   "views": 317,
+   "views": 328,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 29.2
+   "viewsPerDay": 27.6
   },
   {
    "platform": "youtube",
@@ -138,10 +180,10 @@
    "published": "2026-12-18T15:00:07+00:00",
    "seconds": null,
    "format": "short",
-   "views": 196,
+   "views": 200,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 16.5
+   "viewsPerDay": 15.5
   },
   {
    "platform": "youtube",
@@ -152,10 +194,10 @@
    "published": "2026-12-17T20:00:11+00:00",
    "seconds": null,
    "format": "long",
-   "views": 5814,
+   "views": 5950,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 458.3
+   "viewsPerDay": 434.3
   },
   {
    "platform": "youtube",
@@ -166,10 +208,10 @@
    "published": "2026-12-13T17:00:28+00:00",
    "seconds": null,
    "format": "short",
-   "views": 1169,
+   "views": 1209,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 69.5
+   "viewsPerDay": 67.8
   },
   {
    "platform": "youtube",
@@ -180,10 +222,10 @@
    "published": "2026-12-13T00:00:20+00:00",
    "seconds": null,
    "format": "short",
-   "views": 258,
+   "views": 265,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 14.7
+   "viewsPerDay": 14.3
   },
   {
    "platform": "youtube",
@@ -194,52 +236,10 @@
    "published": "2026-12-11T23:00:33+00:00",
    "seconds": null,
    "format": "short",
-   "views": 531,
+   "views": 539,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 28.6
-  },
-  {
-   "platform": "youtube",
-   "id": "_5dufNlts0w",
-   "title": "FTC BIOBUZZ Tier List: Which Scoring Elements Matter Most?",
-   "url": "https://www.youtube.com/watch?v=_5dufNlts0w",
-   "thumb": "https://i.ytimg.com/vi/_5dufNlts0w/mqdefault.jpg",
-   "published": "2026-12-11T15:00:15+00:00",
-   "seconds": null,
-   "format": "long",
-   "views": 2420,
-   "likes": null,
-   "comments": null,
-   "viewsPerDay": 128.1
-  },
-  {
-   "platform": "youtube",
-   "id": "FmSqG4X8zfU",
-   "title": "How Our Passive BIOBUZZ Sorter Works (Free CAD)",
-   "url": "https://www.youtube.com/watch?v=FmSqG4X8zfU",
-   "thumb": "https://i.ytimg.com/vi/FmSqG4X8zfU/mqdefault.jpg",
-   "published": "2026-12-09T20:00:10+00:00",
-   "seconds": null,
-   "format": "long",
-   "views": 1831,
-   "likes": null,
-   "comments": null,
-   "viewsPerDay": 88.5
-  },
-  {
-   "platform": "youtube",
-   "id": "Tq_caGvNfXc",
-   "title": "What the Top 25 BIOBUZZ Robots Do Differently #FTC #BIOBUZZ",
-   "url": "https://www.youtube.com/shorts/Tq_caGvNfXc",
-   "thumb": "https://i.ytimg.com/vi/Tq_caGvNfXc/mqdefault.jpg",
-   "published": "2026-12-09T16:00:30+00:00",
-   "seconds": null,
-   "format": "short",
-   "views": 395,
-   "likes": null,
-   "comments": null,
-   "viewsPerDay": 18.9
+   "viewsPerDay": 27.5
   }
  ],
  "trends": {
