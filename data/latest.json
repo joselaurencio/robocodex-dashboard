@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:48:31+00:00",
+ "updated": "2027-01-01T13:19:06+00:00",
  "accounts": {
   "youtube": {
    "source": "rss",
@@ -33,6 +33,20 @@
  "videos": [
   {
    "platform": "youtube",
+   "id": "b1t_uYsjcmk",
+   "title": "What I Learned in FTC This Year",
+   "url": "https://www.youtube.com/watch?v=b1t_uYsjcmk",
+   "thumb": "https://i.ytimg.com/vi/b1t_uYsjcmk/mqdefault.jpg",
+   "published": "2027-01-01T00:30:34+00:00",
+   "seconds": null,
+   "format": "long",
+   "views": 187,
+   "likes": null,
+   "comments": null,
+   "viewsPerDay": 350.4
+  },
+  {
+   "platform": "youtube",
    "id": "X1-UYOK4_VM",
    "title": "Do you need to buy the new FTC System Core? #ftc #limelight #robots #robocodex #firsttechchallenge",
    "url": "https://www.youtube.com/shorts/X1-UYOK4_VM",
@@ -40,10 +54,10 @@
    "published": "2026-12-30T20:31:53+00:00",
    "seconds": null,
    "format": "short",
-   "views": 1191,
+   "views": 1590,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 1756.1
+   "viewsPerDay": 935.6
   },
   {
    "platform": "youtube",
@@ -54,10 +68,10 @@
    "published": "2026-12-30T20:00:14+00:00",
    "seconds": null,
    "format": "short",
-   "views": 4338,
+   "views": 6786,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 6195.3
+   "viewsPerDay": 3942.1
   },
   {
    "platform": "youtube",
@@ -68,10 +82,10 @@
    "published": "2026-12-30T16:00:01+00:00",
    "seconds": null,
    "format": "short",
-   "views": 336,
+   "views": 524,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 387.5
+   "viewsPerDay": 277.5
   },
   {
    "platform": "youtube",
@@ -82,10 +96,10 @@
    "published": "2026-12-25T15:00:15+00:00",
    "seconds": null,
    "format": "short",
-   "views": 332,
+   "views": 351,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 56.2
+   "viewsPerDay": 50.7
   },
   {
    "platform": "youtube",
@@ -96,10 +110,10 @@
    "published": "2026-12-25T12:00:14+00:00",
    "seconds": null,
    "format": "short",
-   "views": 3211,
+   "views": 3335,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 532.2
+   "viewsPerDay": 472.7
   },
   {
    "platform": "youtube",
@@ -110,10 +124,10 @@
    "published": "2026-12-25T00:00:37+00:00",
    "seconds": null,
    "format": "long",
-   "views": 13040,
+   "views": 13752,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 1995.9
+   "viewsPerDay": 1820.4
   },
   {
    "platform": "youtube",
@@ -124,10 +138,10 @@
    "published": "2026-12-23T16:00:38+00:00",
    "seconds": null,
    "format": "short",
-   "views": 449,
+   "views": 466,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 57.1
+   "viewsPerDay": 52.4
   },
   {
    "platform": "youtube",
@@ -138,10 +152,10 @@
    "published": "2026-12-21T23:00:13+00:00",
    "seconds": null,
    "format": "short",
-   "views": 334,
+   "views": 340,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 34.9
+   "viewsPerDay": 32.1
   },
   {
    "platform": "youtube",
@@ -152,10 +166,10 @@
    "published": "2026-12-21T20:00:24+00:00",
    "seconds": null,
    "format": "long",
-   "views": 4683,
+   "views": 4870,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 482.8
+   "viewsPerDay": 454.2
   },
   {
    "platform": "youtube",
@@ -166,10 +180,10 @@
    "published": "2026-12-19T16:00:02+00:00",
    "seconds": null,
    "format": "short",
-   "views": 328,
+   "views": 333,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 27.6
+   "viewsPerDay": 25.8
   },
   {
    "platform": "youtube",
@@ -180,10 +194,10 @@
    "published": "2026-12-18T15:00:07+00:00",
    "seconds": null,
    "format": "short",
-   "views": 200,
+   "views": 208,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 15.5
+   "viewsPerDay": 14.9
   },
   {
    "platform": "youtube",
@@ -194,10 +208,10 @@
    "published": "2026-12-17T20:00:11+00:00",
    "seconds": null,
    "format": "long",
-   "views": 5950,
+   "views": 6039,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 434.3
+   "viewsPerDay": 410.2
   },
   {
    "platform": "youtube",
@@ -208,10 +222,10 @@
    "published": "2026-12-13T17:00:28+00:00",
    "seconds": null,
    "format": "short",
-   "views": 1209,
+   "views": 1251,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 67.8
+   "viewsPerDay": 66.4
   },
   {
    "platform": "youtube",
@@ -222,24 +236,10 @@
    "published": "2026-12-13T00:00:20+00:00",
    "seconds": null,
    "format": "short",
-   "views": 265,
+   "views": 268,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 14.3
-  },
-  {
-   "platform": "youtube",
-   "id": "G4CqpQgciW8",
-   "title": "The Top 10% Score LESS Here in BIOBUZZ #FTC #BIOBUZZ",
-   "url": "https://www.youtube.com/shorts/G4CqpQgciW8",
-   "thumb": "https://i.ytimg.com/vi/G4CqpQgciW8/mqdefault.jpg",
-   "published": "2026-12-11T23:00:33+00:00",
-   "seconds": null,
-   "format": "short",
-   "views": 539,
-   "likes": null,
-   "comments": null,
-   "viewsPerDay": 27.5
+   "viewsPerDay": 13.7
   }
  ],
  "trends": {
