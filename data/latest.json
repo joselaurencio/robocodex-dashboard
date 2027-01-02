@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:19:06+00:00",
+ "updated": "2027-01-02T11:50:42+00:00",
  "accounts": {
   "youtube": {
    "source": "rss",
@@ -33,6 +33,34 @@
  "videos": [
   {
    "platform": "youtube",
+   "id": "5OLiJUJXfrw",
+   "title": "The ball drop, but a robot catches it",
+   "url": "https://www.youtube.com/shorts/5OLiJUJXfrw",
+   "thumb": "https://i.ytimg.com/vi/5OLiJUJXfrw/mqdefault.jpg",
+   "published": "2027-01-01T18:27:31+00:00",
+   "seconds": null,
+   "format": "short",
+   "views": 1298,
+   "likes": null,
+   "comments": null,
+   "viewsPerDay": 1791.7
+  },
+  {
+   "platform": "youtube",
+   "id": "N1BftI9xwZA",
+   "title": "Is FTC's New $550 Controller Actually Cheaper? #FTC",
+   "url": "https://www.youtube.com/shorts/N1BftI9xwZA",
+   "thumb": "https://i.ytimg.com/vi/N1BftI9xwZA/mqdefault.jpg",
+   "published": "2027-01-01T15:00:14+00:00",
+   "seconds": null,
+   "format": "short",
+   "views": 1752,
+   "likes": null,
+   "comments": null,
+   "viewsPerDay": 2017.5
+  },
+  {
+   "platform": "youtube",
    "id": "b1t_uYsjcmk",
    "title": "What I Learned in FTC This Year",
    "url": "https://www.youtube.com/watch?v=b1t_uYsjcmk",
@@ -40,10 +68,10 @@
    "published": "2027-01-01T00:30:34+00:00",
    "seconds": null,
    "format": "long",
-   "views": 187,
+   "views": 414,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 350.4
+   "viewsPerDay": 281.2
   },
   {
    "platform": "youtube",
@@ -54,10 +82,10 @@
    "published": "2026-12-30T20:31:53+00:00",
    "seconds": null,
    "format": "short",
-   "views": 1590,
+   "views": 1699,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 935.6
+   "viewsPerDay": 644.0
   },
   {
    "platform": "youtube",
@@ -68,10 +96,10 @@
    "published": "2026-12-30T20:00:14+00:00",
    "seconds": null,
    "format": "short",
-   "views": 6786,
+   "views": 7319,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 3942.1
+   "viewsPerDay": 2751.4
   },
   {
    "platform": "youtube",
@@ -82,10 +110,10 @@
    "published": "2026-12-30T16:00:01+00:00",
    "seconds": null,
    "format": "short",
-   "views": 524,
+   "views": 632,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 277.5
+   "viewsPerDay": 223.6
   },
   {
    "platform": "youtube",
@@ -96,10 +124,10 @@
    "published": "2026-12-25T15:00:15+00:00",
    "seconds": null,
    "format": "short",
-   "views": 351,
+   "views": 362,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 50.7
+   "viewsPerDay": 46.0
   },
   {
    "platform": "youtube",
@@ -110,10 +138,10 @@
    "published": "2026-12-25T12:00:14+00:00",
    "seconds": null,
    "format": "short",
-   "views": 3335,
+   "views": 3417,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 472.7
+   "viewsPerDay": 427.5
   },
   {
    "platform": "youtube",
@@ -124,10 +152,10 @@
    "published": "2026-12-25T00:00:37+00:00",
    "seconds": null,
    "format": "long",
-   "views": 13752,
+   "views": 14317,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 1820.4
+   "viewsPerDay": 1685.7
   },
   {
    "platform": "youtube",
@@ -138,10 +166,10 @@
    "published": "2026-12-23T16:00:38+00:00",
    "seconds": null,
    "format": "short",
-   "views": 466,
+   "views": 483,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 52.4
+   "viewsPerDay": 49.2
   },
   {
    "platform": "youtube",
@@ -152,10 +180,10 @@
    "published": "2026-12-21T23:00:13+00:00",
    "seconds": null,
    "format": "short",
-   "views": 340,
+   "views": 347,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 32.1
+   "viewsPerDay": 30.1
   },
   {
    "platform": "youtube",
@@ -166,10 +194,10 @@
    "published": "2026-12-21T20:00:24+00:00",
    "seconds": null,
    "format": "long",
-   "views": 4870,
+   "views": 5000,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 454.2
+   "viewsPerDay": 428.8
   },
   {
    "platform": "youtube",
@@ -180,10 +208,10 @@
    "published": "2026-12-19T16:00:02+00:00",
    "seconds": null,
    "format": "short",
-   "views": 333,
+   "views": 337,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 25.8
+   "viewsPerDay": 24.4
   },
   {
    "platform": "youtube",
@@ -194,10 +222,10 @@
    "published": "2026-12-18T15:00:07+00:00",
    "seconds": null,
    "format": "short",
-   "views": 208,
+   "views": 212,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 14.9
+   "viewsPerDay": 14.3
   },
   {
    "platform": "youtube",
@@ -208,38 +236,10 @@
    "published": "2026-12-17T20:00:11+00:00",
    "seconds": null,
    "format": "long",
-   "views": 6039,
+   "views": 6159,
    "likes": null,
    "comments": null,
-   "viewsPerDay": 410.2
-  },
-  {
-   "platform": "youtube",
-   "id": "L_8wl0h9IPA",
-   "title": "FTC's new motor replaces every motor AND servo (A301) #FTC",
-   "url": "https://www.youtube.com/shorts/L_8wl0h9IPA",
-   "thumb": "https://i.ytimg.com/vi/L_8wl0h9IPA/mqdefault.jpg",
-   "published": "2026-12-13T17:00:28+00:00",
-   "seconds": null,
-   "format": "short",
-   "views": 1251,
-   "likes": null,
-   "comments": null,
-   "viewsPerDay": 66.4
-  },
-  {
-   "platform": "youtube",
-   "id": "sg7MDIPvjRI",
-   "title": "Your Drivers Need More Practice (Free BIOBUZZ Sim) #FTC",
-   "url": "https://www.youtube.com/shorts/sg7MDIPvjRI",
-   "thumb": "https://i.ytimg.com/vi/sg7MDIPvjRI/mqdefault.jpg",
-   "published": "2026-12-13T00:00:20+00:00",
-   "seconds": null,
-   "format": "short",
-   "views": 268,
-   "likes": null,
-   "comments": null,
-   "viewsPerDay": 13.7
+   "viewsPerDay": 393.3
   }
  ],
  "trends": {
